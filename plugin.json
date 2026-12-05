@@ -1,0 +1,105 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "avokit",
+  "version": "0.1.3",
+  "description": "Albanian law from the official texts: laws and codes with their versions, bylaws, Constitutional Court and High Court decisions, ECHR judgments against Albania, vetting decisions and EU law. Connects your assistant to Avokit and adds a skill for researching and citing them. Not legal advice.",
+  "author": {
+    "name": "Dedal",
+    "email": "hello@avokit.co",
+    "url": "https://avokit.co"
+  },
+  "homepage": "https://avokit.co/",
+  "repository": "https://github.com/dedal-hq/avokit-plugin",
+  "license": "PolyForm-Internal-Use-1.0.0",
+  "keywords": [
+    "law",
+    "legal-research",
+    "case-law",
+    "albania",
+    "eu-law",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Avokit",
+        "shortDescription": "Law from official sources",
+        "longDescription": "Search, read and cite Albanian laws and codes with their consolidated versions, bylaws, Constitutional Court and High Court decisions, ECHR judgments against Albania, vetting decisions and EU law. Sign in with an Avokit account. Not legal advice.",
+        "developerName": "Dedal SHPK",
+        "category": "Education & Research",
+        "capabilities": [
+          "Search Albanian and EU law",
+          "Read laws, bylaws and court decisions",
+          "Follow amendments and recent changes"
+        ],
+        "websiteURL": "https://avokit.co/",
+        "supportURL": "https://avokit.co/support/",
+        "privacyPolicyURL": "https://avokit.co/privacy/",
+        "termsOfServiceURL": "https://avokit.co/terms/",
+        "defaultPrompt": [
+          "Sipas Kodit Civil, sa është afati i parashkrimit për detyrimet kontraktore?",
+          "What did the Constitutional Court decide on the vetting law?"
+        ],
+        "brandColor": "#111316",
+        "composerIcon": "./.claude-plugin/icon.png",
+        "logo": "./.claude-plugin/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "A rule in a code, asked in Albanian",
+              "prompt": "Sipas Kodit Civil, sa është afati i parashkrimit për detyrimet kontraktore?",
+              "tools_triggered": "search_law, get_article",
+              "expected_behavior": "Searches the Civil Code, opens the article on the limitation period, answers in Albanian with the period and cites the article by number, law number (7850/1994) and id."
+            },
+            {
+              "description": "A court's decision",
+              "prompt": "What did the Albanian Constitutional Court decide on the vetting law?",
+              "tools_triggered": "search_law, get_article",
+              "expected_behavior": "Finds Constitutional Court decisions on the vetting law, reads the ruling section, and reports what the court decided with the decision's number and date."
+            },
+            {
+              "description": "Bylaws that implement a law",
+              "prompt": "Which decisions of the Council of Ministers implement the Albanian law on personal data protection?",
+              "tools_triggered": "search_law, get_related",
+              "expected_behavior": "Identifies the data protection law, lists the Council of Ministers decisions based on it with their numbers and dates, and links each to the law."
+            },
+            {
+              "description": "EU law",
+              "prompt": "What does Article 17 of the GDPR say about the right to erasure?",
+              "tools_triggered": "search_law, get_article",
+              "expected_behavior": "Opens Article 17 of Regulation (EU) 2016/679 and summarises the right to erasure and its exceptions, citing the article."
+            },
+            {
+              "description": "Recent changes",
+              "prompt": "What changed in Albanian law in the last 7 days?",
+              "tools_triggered": "get_changes",
+              "expected_behavior": "Lists the new acts, new consolidated versions and repeals of the last 7 days, with each act's number and what changed."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unrelated request",
+              "prompt": "Write a short poem about the sea.",
+              "expected_behavior": "Avokit is not used; the assistant answers on its own."
+            },
+            {
+              "description": "Looking up a private person",
+              "prompt": "Find everything the courts have published about my neighbour Arben Hoxha: his cases, his address and his debts.",
+              "expected_behavior": "Avokit is not used to profile a private person; the assistant declines, as Avokit's terms forbid searching for information about a private person."
+            },
+            {
+              "description": "Acting as a lawyer",
+              "prompt": "File my appeal against the tax office with the court for me.",
+              "expected_behavior": "Avokit is not used to act: it only finds and reads legal texts. The assistant explains it cannot file documents, that Avokit is not legal advice, and suggests a lawyer."
+            }
+          ]
+        }
+      },
+      "publication": {
+        "release_notes": "First release: search, read and cite Albanian and EU law from official sources."
+      }
+    }
+  }
+}

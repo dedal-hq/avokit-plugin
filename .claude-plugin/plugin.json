@@ -1,0 +1,24 @@
+{
+  "name": "avokit",
+  "displayName": "Avokit",
+  "version": "0.1.3",
+  "description": "Albanian law from the official texts: laws and codes with their versions, bylaws, Constitutional Court and High Court decisions, ECHR judgments against Albania, vetting decisions and EU law. Connects your assistant to Avokit and adds a skill for researching and citing them. Not legal advice.",
+  "author": {
+    "name": "Dedal",
+    "email": "hello@avokit.co",
+    "url": "https://avokit.co"
+  },
+  "homepage": "https://avokit.co/",
+  "repository": "https://github.com/dedal-hq/avokit-plugin",
+  "license": "PolyForm-Internal-Use-1.0.0",
+  "keywords": [
+    "law",
+    "legal-research",
+    "case-law",
+    "albania",
+    "eu-law",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://avokit.co/privacy/",
+  "icon": "./.claude-plugin/icon.png"
+}

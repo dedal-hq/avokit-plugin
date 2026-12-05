@@ -1,0 +1,15 @@
+{
+  "name": "dedal",
+  "owner": {
+    "name": "Dedal",
+    "email": "hello@avokit.co"
+  },
+  "description": "Plugins from Dedal: Avokit, the law for AI assistants.",
+  "plugins": [
+    {
+      "name": "avokit",
+      "source": "./",
+      "description": "Albanian and EU law from the official texts, with a skill for researching and citing them."
+    }
+  ]
+}

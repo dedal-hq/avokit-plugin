@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "avokit": {
+      "type": "http",
+      "url": "https://mcp.avokit.co/mcp"
+    }
+  }
+}
