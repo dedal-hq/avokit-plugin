@@ -1,14 +1,14 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "avokit",
-  "version": "0.1.4",
+  "version": "0.1.6",
   "description": "Albanian law from the official texts: laws and codes with their versions, bylaws, Constitutional Court and High Court decisions, ECHR judgments against Albania, vetting decisions and EU law. Connects your assistant to Avokit and adds a skill for researching and citing them. Not legal advice.",
   "author": {
     "name": "Dedal",
-    "email": "hello@avokit.co",
-    "url": "https://avokit.co"
+    "email": "hello@avokit.ai",
+    "url": "https://avokit.ai"
   },
-  "homepage": "https://avokit.co/",
+  "homepage": "https://avokit.ai/",
   "repository": "https://github.com/dedal-hq/avokit-plugin",
   "license": "PolyForm-Internal-Use-1.0.0",
   "keywords": [
@@ -32,10 +32,10 @@
           "Read laws, bylaws and court decisions",
           "Follow amendments and recent changes"
         ],
-        "websiteURL": "https://avokit.co/",
-        "supportURL": "https://avokit.co/support/",
-        "privacyPolicyURL": "https://avokit.co/privacy/",
-        "termsOfServiceURL": "https://avokit.co/terms/",
+        "websiteURL": "https://avokit.ai/",
+        "supportURL": "https://avokit.ai/support/",
+        "privacyPolicyURL": "https://avokit.ai/privacy/",
+        "termsOfServiceURL": "https://avokit.ai/terms/",
         "defaultPrompt": [
           "Sipas Kodit Civil, sa është afati i parashkrimit për detyrimet kontraktore?",
           "What did the Constitutional Court decide on the vetting law?"

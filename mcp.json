@@ -3,7 +3,7 @@
   "mcpServers": {
     "avokit": {
       "type": "streamable-http",
-      "url": "https://mcp.avokit.co/mcp"
+      "url": "https://mcp.avokit.ai/mcp"
     }
   }
 }

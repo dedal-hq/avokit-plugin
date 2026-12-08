@@ -1,9 +1,9 @@
 # Avokit plugin for Claude and Codex
 
-[Avokit](https://avokit.co/) gives your AI assistant the texts of the law from official sources, so it can answer
+[Avokit](https://avokit.ai/) gives your AI assistant the texts of the law from official sources, so it can answer
 from the law itself and cite it. This plugin adds two things to Claude (web, desktop, mobile and Claude Code) or Codex:
 
-- **The connection to the Avokit server** (`https://mcp.avokit.co/mcp`). You sign in with your Avokit account.
+- **The connection to the Avokit server** (`https://mcp.avokit.ai/mcp`). You sign in with your Avokit account.
 - **The research skill** (`/avokit:research` in Claude Code). It covers how to:
   - search in legal language;
   - open and check what it cites;
@@ -30,11 +30,11 @@ them in the relevant official source. Avokit holds no commentary and does not gi
 
 ## Access
 
-Using Avokit is subject to the Avokit Terms of Use (avokit.co/terms/).
+Using Avokit is subject to the Avokit Terms of Use (avokit.ai/terms/).
 
-The first time your app connects, a browser window opens on account.avokit.co. Enter your email address and type
-the code we send you. The first time, you also accept the [Terms of Use](https://avokit.co/terms/) and confirm you
-have read the [Privacy Policy](https://avokit.co/privacy/).
+The first time your app connects, a browser window opens on account.avokit.ai. Enter your email address and type
+the code we send you. The first time, you also accept the [Terms of Use](https://avokit.ai/terms/) and confirm you
+have read the [Privacy Policy](https://avokit.ai/privacy/).
 
 ## Install
 
@@ -71,7 +71,7 @@ The plugin is on your claude.ai account, so it also reaches Cowork, and Claude C
 ### ChatGPT, Cursor and VS Code
 
 These apps connect to Avokit directly, without this plugin. Follow the steps for your app at
-[avokit.co/connect](https://avokit.co/connect/).
+[avokit.ai/connect](https://avokit.ai/connect/).
 
 ## Ask it
 
@@ -98,11 +98,11 @@ the European Economic Area. MongoDB's option to train on this data is turned off
 **The search log.** Avokit keeps each search for 90 days to improve results, without your account ID or IP address.
 Leave client names out of what you ask it to look up.
 
-The [Privacy Policy](https://avokit.co/privacy/) has the details.
+The [Privacy Policy](https://avokit.ai/privacy/) has the details.
 
 ## Support
 
-hello@avokit.co
+hello@avokit.ai
 
 ## License
 
@@ -110,4 +110,4 @@ The plugin's files are licensed under the [PolyForm Internal Use License 1.0.0](
 for personal use. Individuals and companies may use and adapt the plugin for their own needs. They may not
 distribute it, or works based on it, to others.
 
-Using the Avokit service needs an Avokit account and is governed by the [Terms of Use](https://avokit.co/terms/).
+Using the Avokit service needs an Avokit account and is governed by the [Terms of Use](https://avokit.ai/terms/).
