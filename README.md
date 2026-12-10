@@ -1,7 +1,7 @@
 # Avokit plugin for Claude and Codex
 
-[Avokit](https://avokit.ai/) gives your AI assistant the texts of the law from official sources, so it can answer
-from the law itself and cite it. This plugin adds two things to Claude (web, desktop, mobile and Claude Code) or Codex:
+[Avokit](https://avokit.ai/) is an MCP server, developed by Dedal SHPK, that connects ChatGPT, Claude and other AI
+assistants to the official texts of Albanian law. This plugin adds two things to Claude (web, desktop, mobile and Claude Code) or Codex:
 
 - **The connection to the Avokit server** (`https://mcp.avokit.ai/mcp`). You sign in with your Avokit account.
 - **The research skill** (`/avokit:research` in Claude Code). It covers how to:
