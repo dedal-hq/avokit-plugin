@@ -1,8 +1,7 @@
 {
   "name": "dedal",
   "owner": {
-    "name": "Dedal",
-    "email": "hello@avokit.ai"
+    "name": "Dedal"
   },
   "description": "Plugins from Dedal: Avokit, the law for AI assistants.",
   "plugins": [

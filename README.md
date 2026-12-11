@@ -36,42 +36,9 @@ The first time your app connects, a browser window opens on account.avokit.ai. E
 the code we send you. The first time, you also accept the [Terms of Use](https://avokit.ai/terms/) and confirm you
 have read the [Privacy Policy](https://avokit.ai/privacy/).
 
-## Install
+## Getting started
 
-### Claude Code
-
-```sh
-claude plugin marketplace add dedal-hq/avokit-plugin
-claude plugin install avokit@dedal
-```
-
-Then sign in:
-1. Start Claude Code and type `/mcp`.
-2. Choose `plugin:avokit:avokit`, then **Authenticate**.
-3. Your browser opens: sign in with your Avokit account.
-
-### Codex
-
-```sh
-codex plugin marketplace add dedal-hq/avokit-plugin
-codex plugin add avokit@dedal
-codex mcp login avokit
-```
-
-### Claude on the web, desktop and mobile
-
-1. Open [Customize > Plugins](https://claude.ai/customize/plugins), choose **Add > Add marketplace** and enter
-   `dedal-hq/avokit-plugin`.
-2. Add **Avokit** from the list.
-3. Open the plugin and go to its **Connectors** tab.
-4. Connect Avokit and sign in with your Avokit account.
-
-The plugin is on your claude.ai account, so it also reaches Cowork, and Claude Code as `avokit@synced`.
-
-### ChatGPT, Cursor and VS Code
-
-These apps connect to Avokit directly, without this plugin. Follow the steps for your app at
-[avokit.ai/connect](https://avokit.ai/connect/).
+The steps for each app, Claude Code and Codex included, are at [avokit.ai/connect](https://avokit.ai/connect/).
 
 ## Ask it
 
@@ -83,9 +50,7 @@ These apps connect to Avokit directly, without this plugin. Follow the steps for
 
 ## Updates
 
-Claude Code and Codex fetch new versions of the plugin from this repository:
-- Claude Code: `claude plugin marketplace update dedal`
-- Codex: `codex plugin marketplace upgrade`
+Claude Code and Codex get new versions of the plugin from this repository.
 
 ## Privacy
 

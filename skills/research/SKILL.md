@@ -7,7 +7,7 @@ description: Research law with Avokit's tools (search_law, get_article, get_law,
 
 Avokit holds the texts of the law from official sources, as unofficial copies for legal research. Today these are
 Albania's, plus EU law:
-- every law and code from the Official Journal (qbz.gov.al), with its consolidated versions;
+- every law and code from the Official Journal (Fletorja Zyrtare), with its consolidated versions;
 - the bylaws of the government and other institutions;
 - the courts' decisions, cut into sections;
 - EU acts, in English.
@@ -27,7 +27,7 @@ Decide before searching:
   - one act;
   - one article, such as "al/ligj/2015/136#neni-143";
   - a prefix, such as "al/gjl" or "eu/".
-- **EU law**: search in English. Albanian laws that transpose an EU act link to it (`get_related`).
+- **EU law**: search in English. Albanian laws that transpose an EU act point to it (`get_related`).
 
 ## 2. Search
 
@@ -77,7 +77,7 @@ dates**. When the exact date of a change matters:
 1. Find the amending law with `get_related(law, "amended_by")`.
 2. Read its own provision on entry into force.
 
-## 5. Follow the links
+## 5. Related acts
 
 `get_related(law_id, relation)` connects the texts:
 - `implemented_by` / `based_on`: the bylaws issued under a law. Fees, procedures, forms and deadlines often live
