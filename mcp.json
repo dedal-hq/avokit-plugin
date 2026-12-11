@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "avokit": {
+      "type": "streamable-http",
+      "url": "https://mcp.avokit.ai/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "authorizationUrl": "https://avokit-ov6cy8.eu1.zitadel.cloud/oauth/v2/authorize",
+            "tokenUrl": "https://avokit-ov6cy8.eu1.zitadel.cloud/oauth/v2/token",
+            "registrationUrl": "https://avokit-ov6cy8.eu1.zitadel.cloud/oauth/v2/register",
+            "baseScopes": [
+              "openid",
+              "offline_access"
+            ],
+            "defaultScopes": [
+              "openid",
+              "offline_access"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
