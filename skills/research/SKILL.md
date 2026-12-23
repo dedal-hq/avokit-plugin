@@ -147,7 +147,7 @@ Decisions are cut into sections:
   number (act_type `kpp`, group and family `regulators`).
   - It is an administrative body, not a court. Under ligji 162/2020 (neni 121) its decisions are appealed to the
     Gjykata Administrative e Apelit; older ones went to the court the law then in force named (ligji 9643/2006,
-    neni 64). For a given decision, check the appeal article of the law it applied.
+    neni 64/3). For a given decision, check the appeal article of the law it applied.
   - A decision on joined complaints is held once. A search hit lists the other records of it in `same_decision`,
     `get_law` in `other_ids`; opened by another of its ids, the answer names that id in `moved_from`. Cite the id
     the answer gives.
