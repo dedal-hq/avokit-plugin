@@ -111,8 +111,12 @@ Decisions are cut into sections:
 
 - **The title names what was asked (Objekti), not what was decided.** Read `outcome` or `#sec-dispozitivi` before
   saying who won. "Rrëzimin e kërkesës" means the request failed. For the Public Procurement Commission, `outcome`
-  is its ruling: "Të pranojë ankesën" (complaint upheld), "Të mos pranojë" (rejected), "të mos marrë në shqyrtim"
-  (not examined), often with what the contracting authority must do next.
+  is its ruling, often with what the contracting authority must do next:
+  - "Të pranojë ankesën": complaint upheld; "Të pranojë pjesërisht ankesën": partly upheld;
+  - "Të mos pranojë ankesën" (also "Të mospranojë"): rejected; "Të mos marrë në shqyrtim": not examined;
+  - "Të lejojë autoritetin kontraktor për vijimin ...": the procurement may go on;
+  - "Të mbyllë çështjen" or "Të përfundojë / Të pushojë procedimin administrativ": the case closed without a
+    ruling on the merits, for example a withdrawn complaint.
 - Quote the court's reasoning (`vleresimi` / `arsyetimi`) as the court's view, not the parties' arguments.
 
 ### Courts and ids
@@ -141,14 +145,17 @@ Decisions are cut into sections:
 - **Public Procurement Commission** (Komisioni i Prokurimit Publik, KPP), on complaints in public procurement:
   `al/kpp/<year>/<n>`, or `al/kpp/<year>/prot-<n>` by the complaint's protocol number when the decision has no
   number (act_type `kpp`, group and family `regulators`).
-  - It is an administrative body: its decisions are appealed to the administrative courts.
+  - It is an administrative body, not a court. Under ligji 162/2020 (neni 121) its decisions are appealed to the
+    Gjykata Administrative e Apelit; older ones went to the court the law then in force named (ligji 9643/2006,
+    neni 64). For a given decision, check the appeal article of the law it applied.
   - A decision on joined complaints is held once. A search hit lists the other records of it in `same_decision`,
     `get_law` in `other_ids`; opened by another of its ids, the answer names that id in `moved_from`. Cite the id
     the answer gives.
   - Personal data is masked on a best-effort basis. Answers that name a KPP decision carry a `privacy_notice`; pass
     it on when you quote one.
-  - Search by subject, or with act_type `kpp`. A query with only the letters "KPP" may find the Criminal Procedure
-    Code instead: write "Komisioni i Prokurimit Publik" in full.
+  - Search by the procurement issue in Albanian (the tender, the ground of complaint), or with act_type `kpp`. Do
+    not add a `subject` filter: KPP decisions have no subjects, so it hides them all. A query with only the letters
+    "KPP" may find the Criminal Procedure Code instead: write "Komisioni i Prokurimit Publik" in full.
 - **Decisions of the Council of Ministers and other institutions**: `al/vendim/<year>/<n>` (act_type `vendim`), in
   points: `#hyrje` is the legal basis, `#pika-3` a point, `#shtojca-1` an annex.
   - Other institutions number their decisions the same way, so read `institution`.
@@ -192,8 +199,9 @@ Decide from context. When it is unclear, try both: the Code by number, the Commi
 - Say plainly what you did not find or could not confirm, and what you searched for. For example: a missing bylaw,
   an unclear date of entry into force, or no case law.
 - Do not fill gaps from memory: Avokit's texts are newer than your training.
-- Cite acts published in an official journal with the journal's number and year, and court decisions with the court
-  and the decision's number and date.
+- Cite acts published in an official journal with the journal's number and year, and court and Commission decisions
+  with the body that gave them and the decision's number and date. For an `al/kpp/<year>/prot-<n>` decision, which
+  has no number, give the complaint's protocol number.
 - Avokit's texts are unofficial copies for legal research, not advice. Tell the user to check important points in
   the official source and with a lawyer.
 - Court and Commission decisions other than the Constitutional Court's are in the paid plans. When a result's
