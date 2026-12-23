@@ -23,6 +23,7 @@ Today, Albanian law and EU law:
 - decisions of the Constitutional Court and the High Court, cut into sections (facts, arguments, reasoning, ruling);
 - ECHR judgments against Albania, in Albanian translation;
 - vetting decisions of the Independent Qualification Commission (KPK) and the Special Appeal Chamber (KPA);
+- decisions of the Public Procurement Commission (KPP) on procurement complaints;
 - EU law, in English.
 
 We update the content regularly from official sources, usually every day. The texts are unofficial copies: check
